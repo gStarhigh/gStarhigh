@@ -2,45 +2,6 @@
 
 - 📫 How to reach me: gustafstar@hotmail.com, or linkedin: https://www.linkedin.com/in/gustaf-starh%C3%B6g/
 
-## See my repositories for my finished projects:
-- ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) Repo:
-https://github.com/gStarhigh/pro1
-  - Finished project:
-https://gstarhigh.github.io/pro1/
-Grade = Merit!
-
-- ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) Repo:
-https://github.com/gStarhigh/pro2
-  - Finished project:
-https://gstarhigh.github.io/pro2/
-Grade = Merit!
-
-- ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) Repo:
-https://github.com/gStarhigh/pro3
-Grade = Merit!
-
-- ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) Repo:
-https://github.com/gStarhigh/pro4
-Grade = Merit!
-
-- ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) Repo:
-https://github.com/gStarhigh/pro5
-Grade = Merit!
-
-The above projects were made for my course at Code Institute.
-
-Diploma as a Fullstack Software Developer from Code Institute with the total grade of Merit!
-
- In progress:
-- ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) Repo:
-https://github.com/gStarhigh/starhogfarm
-
-  Deployed at: https://www.starhoggard.se/
-
-
-
-## - 🌱 I’m currently learning:
-
 ## My skills are:
 
 ### Languages 📋:
